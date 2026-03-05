@@ -6,15 +6,17 @@ Run Ollama models locally and serve them up as a REST API with key.
 `curl -fsSL https://ollama.com/install.sh | sh`
 
 ## Ollama pull and run model
-`ollama pull gemma2:2b`
-`ollama run gemma2:2b`
+- `ollama pull gemma2:2b`
+- `ollama run gemma2:2b`
 
-# start Ollama application API
+## Start Ollama application API
 - modify the port and API key in the prodStart.txt script
 - modify the LLM_LOG_FILE setting in the prodStart.txt script
 - then from the python-flask-server directory
-`. ./prodStart.txt`
+- `. ./prodStart.txt`
 
-## test REST call Ollama application API
-`curl -G 'http://127.0.0.1:5000/ask' -H 'X-API-Key: change-me' --data-urlencode 'prompt=Explain how to QC scRNA-seq counts and common pitfalls.'`
+## Test REST call Ollama application API
+- `curl -G 'http://127.0.0.1:8082/ask' -H 'X-API-Key: change-me' --data-urlencode 'prompt=Explain how to QC scRNA-seq counts and common pitfalls.'`
+
+
 
