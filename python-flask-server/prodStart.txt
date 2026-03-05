@@ -1,0 +1,13 @@
+
+
+export PORT=8082
+export API_KEY='dudeman'
+export OLLAMA_BASE_URL='http://127.0.0.1:11434'
+export OLLAMA_MODEL='gemma2:2b'
+
+export LLM_LOG_FILE=/home/ubuntu/Applications/Logs/ollamaFlask.log
+export LLM_LOG_FILE=/home/javaprog/Code/PythonWorkspace/MachineLearningPython/DccKP/ML/OllamaFlask/ollamaFlask.log
+
+gunicorn -w 4 --bind 0.0.0.0:$PORT ollamaFlask:app --timeout 3600 --log-file $LLM_LOG_FILE --capture-output
+
+
