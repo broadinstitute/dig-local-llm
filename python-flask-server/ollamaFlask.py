@@ -266,6 +266,10 @@ def security_gate():
 
 @app.get("/health")
 def health():
+    # log
+    logger.info("got health check request")
+
+    # return
     return jsonify({"ok": True})
 
 

@@ -9,6 +9,9 @@ Run Ollama models locally and serve them up as a REST API with key.
 - `ollama pull gemma2:2b`
 - `ollama run gemma2:2b`
 
+## Python setup
+- This application was developed using `Python 3.10.8`
+
 ## Start Ollama application API
 - modify the port and API key in the prodStart.txt script
 - modify the LLM_LOG_FILE setting in the prodStart.txt script
@@ -16,7 +19,12 @@ Run Ollama models locally and serve them up as a REST API with key.
 - `. ./prodStart.txt`
 
 ## Test REST call Ollama application API
-- `curl -G 'http://127.0.0.1:8082/ask' -H 'X-API-Key: change-me' --data-urlencode 'prompt=Explain how to QC scRNA-seq counts and common pitfalls.'`
+- `curl -X POST 'http://127.0.0.1:8082/ask' -H 'Content-Type: application/json' -H 'X-API-Key: change-me' -d '{"prompt":"Explain how to QC scRNA-seq counts and common pitfalls."}'`
+
+
+## Securely run in production on AWS
+- create user
+- `sudo adduser --system --group --home /opt/ollama-flask --shell /usr/sbin/nologin ollamaapp`
 
 
 
