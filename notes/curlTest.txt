@@ -6,3 +6,11 @@ curl -X POST 'http://127.0.0.1:8082/ask' \
   -d '{"prompt":"Create a concise biological label (2–6 words) for this gene-set group. Return ONLY the label summary.Gene sets: REACTOME_PLASMA_LIPOPROTEIN_ASSEMBLY_REMODELING_AND_CLEARANCE, WP_CHOLESTEROL_METABOLISM, WP_STATIN_INHIBITION_OF_CHOLESTEROL_PRODUCTION, REACTOME_PLASMA_LIPOPROTEIN_REMODELING,REACTOME_METABOLISM_OF_VITAMINS_AND_COFACTORS", \
     "system": "You are a computational biologist. Be concise."}'
 
+
+curl -X POST 'http://ec2-3-239-9-248.compute-1.amazonaws.com:8090/ask' \
+  -H 'Content-Type: application/json' \
+  -H 'X-API-Key: pparg-pcsk9' \
+  -d '{"prompt":"Create a concise biological label (2–6 words) for this gene-set group. Return ONLY the label summary.Gene sets: REACTOME_PLASMA_LIPOPROTEIN_ASSEMBLY_REMODELING_AND_CLEARANCE, WP_CHOLESTEROL_METABOLISM, WP_STATIN_INHIBITION_OF_CHOLESTEROL_PRODUCTION, REACTOME_PLASMA_LIPOPROTEIN_REMODELING,REACTOME_METABOLISM_OF_VITAMINS_AND_COFACTORS", "system": "You are a computational biologist. Be concise."}'
+
+
+
